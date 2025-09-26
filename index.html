@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanta Somali RP Server</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="shanta.png" alt="Shanta Somali Logo" class="logo-img">
+                <span class="logo-text">Shanta Somali</span>
+            </div>
+            <div class="header-right">
+                <span class="server-announcement">Server Announcement</span>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-header">
+            <h3>Menu Links</h3>
+            <button class="nav-close" id="navClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="nav-links">
+            <a href="javascript:void(0)" class="nav-link active" data-page="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="javascript:void(0)" class="nav-link" data-page="about">
+                <i class="fas fa-users"></i>
+                <span>About Us</span>
+            </a>
+            <a href="javascript:void(0)" class="nav-link" data-page="rules">
+                <i class="fas fa-gavel"></i>
+                <span>Rules</span>
+            </a>
+            <a href="javascript:void(0)" class="nav-link" data-page="contact">
+                <i class="fas fa-envelope"></i>
+                <span>Contact Us</span>
+            </a>
+            <a href="javascript:void(0)" class="nav-link" data-page="discord">
+                <i class="fab fa-discord"></i>
+                <span>Discord</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="hero-section">
+                <h1 class="hero-title">Welcome to Shanta Somali RP</h1>
+                <div class="hero-content">
+                    <p class="hero-description">
+                        Welcome to Shanta Somali RP, the ultimate roleplay server where players can live out their stories, create gangs, engage in police operations, VIP missions, hostage scenarios, and government roles.
+                    </p>
+                    <p class="hero-description">
+                        Our server is designed for fun, immersive roleplay, and community interaction. Please follow all server rules to ensure a fair and enjoyable experience for everyone.
+                    </p>
+                    
+                    <div class="features-section">
+                        <h2>Key Features:</h2>
+                        <ul class="features-list">
+                            <li>Gangs & Criminal Roleplay</li>
+                            <li>Police & Government Operations</li>
+                            <li>Hostage & VIP Missions</li>
+                            <li>Community Events & Roleplay Challenges</li>
+                            <li>Fair Play & Respectful Environment</li>
+                        </ul>
+                    </div>
+                    
+                    <p class="hero-cta">
+                        Join us, create your character, and experience the rich world of Shanta Somali RP!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div class="page" id="about">
+            <div class="content-section">
+                <h1>About Us</h1>
+                <div class="about-content">
+                    <h2>About Shanta Somali RP</h2>
+                    <p>
+                        Shanta Somali RP is a premier roleplay server where creativity meets community. Our goal is to provide a safe, fun, and immersive environment where players can experience the full spectrum of roleplay—from street gangs and police operations to government roles, VIP missions, and hostage scenarios.
+                    </p>
+                    
+                    <h3>We focus on:</h3>
+                    <div class="focus-areas">
+                        <div class="focus-item">
+                            <h4>Community Interaction</h4>
+                            <p>Collaborate, compete, and make friends.</p>
+                        </div>
+                        <div class="focus-item">
+                            <h4>Realistic Roleplay</h4>
+                            <p>Follow rules to create a believable world.</p>
+                        </div>
+                        <div class="focus-item">
+                            <h4>Exciting Events</h4>
+                            <p>Participate in missions, challenges, and server-wide events.</p>
+                        </div>
+                        <div class="focus-item">
+                            <h4>Fair Play</h4>
+                            <p>Respect fellow players and staff for a positive experience.</p>
+                        </div>
+                    </div>
+                    
+                    <p class="about-conclusion">
+                        Our team works tirelessly to maintain a balanced, engaging, and constantly evolving server for all players. Join us and be part of the Shanta Somali RP family!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rules Page -->
+        <div class="page" id="rules">
+            <div class="content-section">
+                <h1>Server Rules</h1>
+                <div class="breadcrumb">
+                    <span>Home</span> / <span>Rules</span>
+                </div>
+                
+                <div class="rules-grid">
+                    <div class="rule-category" data-rule="server">
+                        <div class="rule-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Shuruucda Serverka</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="robbery">
+                        <div class="rule-icon">
+                            <i class="fas fa-mask"></i>
+                        </div>
+                        <h3>Shuruucda Robberyga</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="leader">
+                        <div class="rule-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Shuruucda Leaderka</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="police">
+                        <div class="rule-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Shuruucda Policeka</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="army">
+                        <div class="rule-icon">
+                            <i class="fas fa-fighter-jet"></i>
+                        </div>
+                        <h3>Shuruucda Armyga</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="medical">
+                        <div class="rule-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Shuruucda Medicalka</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="government">
+                        <div class="rule-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h3>Shuruucda Governmentiga</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="mechanic">
+                        <div class="rule-icon">
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <h3>Shuruucda Mechanic</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="gangs">
+                        <div class="rule-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h3>Shuruucda Gangska</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="arrest">
+                        <div class="rule-icon">
+                            <i class="fas fa-handcuffs"></i>
+                        </div>
+                        <h3>Arrest System</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="vip">
+                        <div class="rule-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Shuruucda VIPga</h3>
+                    </div>
+                    
+                    <div class="rule-category" data-rule="hostage">
+                        <div class="rule-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h3>Shuruucda Hostageka</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div class="page" id="contact">
+            <div class="content-section">
+                <h1>Contact Us</h1>
+                <div class="contact-content">
+                    <p class="contact-intro">Reach us anytime via <a href="https://discord.gg/CumpUBAbEf" target="_blank" class="discord-link">Discord</a> or email at <a href="mailto:shantasomali49@gmail.com" class="email-link">shantasomali49@gmail.com</a></p>
+                    
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="firstName" name="firstName" placeholder="First name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="lastName" name="lastName" placeholder="Last name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Message" rows="6" required></textarea>
+                            </div>
+                            <div class="form-group captcha-group">
+                                <span class="captcha-text">11 + 8 =</span>
+                                <input type="number" id="captcha" name="captcha" placeholder="Answer" required min="19" max="19">
+                            </div>
+                            <button type="submit" class="send-btn">SEND</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Discord Page -->
+        <div class="page" id="discord">
+            <div class="content-section">
+                <h1>Discord</h1>
+                <div class="discord-content">
+                    <div class="discord-info">
+                        <i class="fab fa-discord discord-logo"></i>
+                        <h2>Join Our Discord Server</h2>
+                        <p>Connect with the Shanta Somali RP community on Discord for:</p>
+                        <ul>
+                            <li>Real-time server updates and announcements</li>
+                            <li>Community discussions and roleplay coordination</li>
+                            <li>Support from staff and experienced players</li>
+                            <li>Event notifications and participation</li>
+                            <li>Voice channels for enhanced roleplay experience</li>
+                        </ul>
+                        <a href="https://discord.gg/CumpUBAbEf" target="_blank" class="discord-btn">Join Discord</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rule Detail Pages (Hidden by default) -->
+        <div class="rule-detail" id="server-rules" style="display: none;">
+            <!-- Server rules content will be populated by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
